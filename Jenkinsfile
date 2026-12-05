@@ -9,7 +9,7 @@ pipeline {
                 echo 'Downloading source code from GitHub'
 
                 git branch: 'main',
-                    url: 'YOUR_GITHUB_REPOSITORY_URL'
+                    url: 'https://github.com/Sugaru31/ai-jenkins-analyzer.git'
             }
         }
 
